@@ -1,0 +1,18 @@
+# Node modules
+node_modules/
+
+# Environment files
+.env
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Database files
+server/db.sql
+server/database.sql
+
+# Build
+client/dist/
+client/build/
